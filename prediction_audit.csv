@@ -1,0 +1,2 @@
+timestamp,request_id,predicted_default,default_probability,top_contributing_features
+2026-12-13T11:42:48.897772+00:00,88b87d3f-94df-4cfe-aa13-5c13aea641d7,0,0.19162,"previous_defaults, loan_amount, debt_to_income_ratio, missed_payments_12m, credit_utilization"

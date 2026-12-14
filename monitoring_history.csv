@@ -1,0 +1,2 @@
+timestamp,total_records,missing_cells,missing_percentage,duplicate_rows,features_with_drift,average_psi,accuracy,precision,recall,f1_score,roc_auc,api_audit_records,average_api_default_probability
+2026-12-13T11:54:59.426470+00:00,12000,0,0.0,0,0,0.00019700000000000002,0.735,0.6168,0.2885,0.3931,0.7092,1,0.1916

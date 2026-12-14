@@ -1,0 +1,10 @@
+feature,psi,status
+annual_income,0.000228,No Significant Drift
+employment_years,0.000464,No Significant Drift
+credit_history_months,0.000177,No Significant Drift
+debt_to_income_ratio,0.000184,No Significant Drift
+credit_utilization,0.000308,No Significant Drift
+missed_payments_12m,1.4e-05,No Significant Drift
+previous_defaults,0.0,No Significant Drift
+loan_amount,0.00026,No Significant Drift
+savings_balance,0.000138,No Significant Drift
